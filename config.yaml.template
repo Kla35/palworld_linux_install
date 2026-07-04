@@ -1,0 +1,9 @@
+install:
+  username: steam
+  password: change_me
+server:
+  config:
+    admin_password: jfid9UJa8DJAd9aqndFJF93
+    server_name: Palworld Server
+    server_password: change_me
+    pal_egg: 72
